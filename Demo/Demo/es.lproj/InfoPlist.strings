@@ -1,0 +1,3 @@
+"NSLocationWhenInUseUsageDescription" = "Usamos su ubicación para mostrar el clima de su área actual.";
+"NSMicrophoneUsageDescription" = "Necesitamos acceso al micrófono para habilitar la búsqueda por voz de ciudades.";
+"NSSpeechRecognitionUsageDescription" = "Usamos reconocimiento de voz para buscar ciudades por voz.";

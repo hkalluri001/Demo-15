@@ -1,0 +1,32 @@
+/* WeatherSearchView */
+"weather_title" = "Clima";
+"search_placeholder" = "Buscar ciudad...";
+"error_title" = "Error";
+"ok_button" = "Aceptar";
+"loading_weather" = "Cargando clima...";
+
+/* WeatherDetailCard */
+"temperature_format" = "%d°F";
+"feels_like_format" = "Se siente como %d°F";
+"humidity_label" = "Humedad";
+"wind_label" = "Viento";
+"pressure_label" = "Presión";
+"feels_like_label" = "Sensación";
+"humidity_format" = "%d%%";
+"wind_format" = "%.1f m/s";
+"pressure_format" = "%d hPa";
+
+/* WeatherError */
+"error_invalid_city" = "Por favor, ingrese un nombre de ciudad válido.";
+"error_city_not_found" = "Ciudad no encontrada. Verifique el nombre e intente de nuevo.";
+"error_network_unavailable" = "Red no disponible. Verifique su conexión.";
+"error_server" = "Error del servidor. Intente más tarde.";
+"error_unauthorized" = "Clave de API no válida. Verifique su clave de OpenWeatherMap.";
+"error_decoding_failed" = "No se pudieron procesar los datos del clima.";
+"error_location_denied" = "Acceso a ubicación denegado. Busque una ciudad manualmente.";
+"error_microphone_denied" = "Acceso al micrófono denegado. Habilítelo en Configuración.";
+"error_speech_recognition_denied" = "Reconocimiento de voz denegado. Habilítelo en Configuración.";
+
+/* WeatherViewModel fallbacks */
+"fallback_invalid_city" = "Ciudad no válida";
+"fallback_unknown_error" = "Error desconocido";

@@ -1,0 +1,32 @@
+/* WeatherSearchView */
+"weather_title" = "Weather";
+"search_placeholder" = "Search city...";
+"error_title" = "Error";
+"ok_button" = "OK";
+"loading_weather" = "Loading weather...";
+
+/* WeatherDetailCard */
+"temperature_format" = "%d°F";
+"feels_like_format" = "Feels like %d°F";
+"humidity_label" = "Humidity";
+"wind_label" = "Wind";
+"pressure_label" = "Pressure";
+"feels_like_label" = "Feels Like";
+"humidity_format" = "%d%%";
+"wind_format" = "%.1f m/s";
+"pressure_format" = "%d hPa";
+
+/* WeatherError */
+"error_invalid_city" = "Please enter a valid city name.";
+"error_city_not_found" = "City not found. Please check the name and try again.";
+"error_network_unavailable" = "Network is unavailable. Please check your connection.";
+"error_server" = "Server error. Please try again later.";
+"error_unauthorized" = "Invalid API key. Please check your OpenWeatherMap API key.";
+"error_decoding_failed" = "Failed to process weather data.";
+"error_location_denied" = "Location access denied. Please search for a city manually.";
+"error_microphone_denied" = "Microphone access denied. Please enable it in Settings.";
+"error_speech_recognition_denied" = "Speech recognition denied. Please enable it in Settings.";
+
+/* WeatherViewModel fallbacks */
+"fallback_invalid_city" = "Invalid city";
+"fallback_unknown_error" = "Unknown error";
